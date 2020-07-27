@@ -2,7 +2,7 @@
 
 ### 書き方例
 ```
-!#html
+#!html
     <head prefix="og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# website: http://ogp.me/ns/website#">
         <meta property="og:url" content="<%= VUE_APP_URL %>">
         <meta property="og:type" content="website">
@@ -34,6 +34,6 @@
 スマホで動作しない書き方もあったので、念のため動くものをメモ。
 
 ```
-!#html
+#!html
 <a href="http://twitter.com/share?url=[シェアするURL]&text=[ツイート内テキスト]&hashtags=トーラム" target="_blank">ツイート</a>
 ```
