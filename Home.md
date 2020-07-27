@@ -1,42 +1,4 @@
-# Welcome
-
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
-
-## Wiki features
-
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
-
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
-
-```
-$ git clone https://yukih@bitbucket.org/yukih/toram-combo.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+* [スキル計算のルール](https://bitbucket.org/yukih/toram-combo/wiki/%E3%82%B9%E3%82%AD%E3%83%AB%E8%A8%88%E7%AE%97%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%AB)
+* [画像素材・フォント](https://bitbucket.org/yukih/toram-combo/wiki/%E7%94%BB%E5%83%8F%E7%B4%A0%E6%9D%90%E3%83%BB%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88)
+* [サイトパフォーマンス改善](https://bitbucket.org/yukih/toram-combo/wiki/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E6%94%B9%E5%96%84)
+* [OGPタグ・SNSシェアリンク](https://bitbucket.org/yukih/toram-combo/wiki/OGP%E3%82%BF%E3%82%B0%E3%83%BBSNS%E3%82%B7%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%AF)
